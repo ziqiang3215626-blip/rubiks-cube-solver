@@ -99,7 +99,7 @@ function invertMoves(moves) {
 // round 0 for every cube, then round 1, and so on -- under one shared node cap, so a hard early cube cannot
 // starve the later ones and the whole set's work is bounded no matter what the draw holds.
 const IMPROVE_ROUNDS = [400000, 1500000, 2500000];
-const SET_IMPROVE_CAP = 150000000;
+const SET_IMPROVE_CAP = 100000000;
 let improveSpent = 0;
 
 function buildViews(facelets) {
